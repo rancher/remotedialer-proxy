@@ -7,7 +7,7 @@ require (
 	github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674
 	github.com/rancher/dynamiclistener v0.8.5-rc.1
 	github.com/rancher/remotedialer v0.6.1
-	github.com/rancher/wrangler/v3 v3.6.1
+	github.com/rancher/wrangler/v3 v3.6.2-rc.1
 	github.com/sirupsen/logrus v1.10.2
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.35.8

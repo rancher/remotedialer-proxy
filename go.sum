@@ -90,8 +90,8 @@ github.com/prometheus/common v0.70.0 h1:bcpru3tWPVnxGnETLgOV5jbp/JRXgYEyv65CuBLA
 github.com/prometheus/common v0.70.0/go.mod h1:S/SFasQmgGiYH6C81LKCtYa8QACgthGg5zxL2udV7SY=
 github.com/prometheus/procfs v0.21.1 h1:GljZCt+zSTS+NZq88cyQ1LjZ+RCHp3uVuabBWA5+OJI=
 github.com/prometheus/procfs v0.21.1/go.mod h1:aB55Cww9pdSJVHk0hUf0inxWyyjPogFIjmHKYgMKmtY=
-github.com/rancher/dynamiclistener v0.10.1 h1:qchQyxKO6mVVcaA0YLEiWBU74kBFLD4hgWgl00r6qGg=
-github.com/rancher/dynamiclistener v0.10.1/go.mod h1:ILo9CaAlVjV4hUozsU6/prNylrIVMjW4mmOwPPAC7Js=
+github.com/rancher/dynamiclistener v0.10.2 h1:8cMiBHoKgw3e6pKYxyh8P4an6tNrGXMTlOtBmAHrv14=
+github.com/rancher/dynamiclistener v0.10.2/go.mod h1:e1wR8CJDt+feaKmP3meEOHLK7t1kqkk+cuRV9g1LWKM=
 github.com/rancher/lasso v0.2.10 h1:8yz31RMjSDQkg0K4+2EuaO+FGorbNDgWDfdCVTNzElk=
 github.com/rancher/lasso v0.2.10/go.mod h1:O/+Qi1B0rDFsDuIbPecaUzvAdKNUFg9eZZFAuegnTh0=
 github.com/rancher/remotedialer v0.6.2 h1:H3NpVN5kSFK1GbNNlqphfLtJXnRbGp+5wowqo8mSwVI=

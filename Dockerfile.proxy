@@ -6,7 +6,7 @@ RUN go mod download
 
 RUN CGO_ENABLED=0 go build -o /app/bin/proxy ./cmd/proxy
 
-FROM registry.suse.com/bci/bci-nano:16.0@sha256:835a466aa014988165d4be3ef6421b233495bca9c46adbf8964da21ceea918e7
+FROM registry.suse.com/bci/bci-nano:16.0@sha256:a2fdbaea941e3dfbbc8dc86edd16ed283e1da89b85d21afdec3b1f7badeefaa2
 COPY --from=builder /app/bin/proxy /usr/bin/proxy
 USER 1000
 CMD ["/usr/bin/proxy"]

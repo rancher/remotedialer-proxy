@@ -79,6 +79,7 @@ func (r *PortForward) Start() error {
 	r.readyCh = make(chan struct{}, 1)
 	r.readyErr = make(chan error, 1)
 
+	readyCh := r.readyCh
 	go func() {
 		for {
 			select {
@@ -86,7 +87,10 @@ func (r *PortForward) Start() error {
 				logrus.Infoln("Goroutine stopped.")
 				return
 			default:
-				err := r.runForwarder(ctx, r.readyCh, r.ports)
+				err := r.runForwarder(ctx, readyCh, r.ports)
+				// client-go closes the ready channel before it can lose the
+				// connection, and closing it again on a retry would panic.
+				readyCh = nil
 				if err != nil {
 					if errors.Is(err, portforward.ErrLostConnectionToPod) {
 						logrus.Errorf("Lost connection to pod: %v, retrying in %d secs.", err, podConnectionRetryTimeout/time.Second)
